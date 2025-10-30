@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blackjack - Jogo Profissional</title>
+    
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <nav class="top-navbar">
+        <a href="../Projeto Pro1/index.html" class="nav-link"> ← Exit</a>
+    </nav>
+
+    <div class="table-container"> 
+        <div class="game-area">
+            <h1>Blackjack</h1>
+            <p id="message-el">Want to play a round?</p>
+            <div class="dealer-cards">
+            </div>
+
+            <div class="player-cards-info">
+                <p>Cards:</p>
+                <p id="cards-el"></p> 
+                <p id="sum-el">Sum:</p>
+            </div>
+        </div>
+
+        <div class="footer-controls">
+            <p id="player-el">Player 1: $100</p>
+            <div class="game-controls">
+                <button onclick="startGame()">START GAME</button>
+                <button onclick="newCard()">NEW CARD</button>
+            </div>
+            <p class="bet-info">Total Bet: $0</p>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>

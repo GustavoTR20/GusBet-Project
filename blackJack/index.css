@@ -1,0 +1,204 @@
+body {
+    background-image: url('img/bj.jpg');
+    background-size: cover; 
+    background-attachment: fixed; 
+    background-color: #0a0a0a; 
+    font-family: 'Montserrat', sans-serif; 
+    font-weight: bold;
+    color: #e0e0e0; 
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.75);
+    z-index: -1; 
+}
+
+.top-navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 0 50px;
+    box-sizing: border-box;
+    z-index: 100;
+}
+
+.nav-link {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 500;
+    padding: 0;
+    transition: color 0.2s ease-in-out;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-link:hover {
+    color: #ffc107;
+}
+
+.table-container {
+    width: 100%;
+    max-width: 1200px;
+    height: 70vh;
+    margin-top: 5vh;
+    background-color: #004d40;
+    border-radius: 0 0 50% 50%;
+    border: 15px solid #6b4423;
+    border-top: none; 
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.9); 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    position: relative;
+    box-shadow: 
+        0 30px 60px rgba(0, 0, 0, 0.9),
+        inset 0 0 80px rgba(0, 0, 0, 1), 
+        inset 0 0 20px rgba(255, 193, 7, 0.2); 
+}
+
+.game-area {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+h1 {
+    color: #ffc107;
+    font-size: 3.5em;
+    letter-spacing: 5px;
+    text-shadow: 0 0 20px rgba(255, 193, 7, 0.8), 0 0 5px rgba(255, 193, 7, 0.5); 
+    margin: 0;
+}
+
+#message-el {
+    color: #c4c4c4;
+    font-size: 1.5em; 
+    margin: 0;
+}
+
+.player-cards-info {
+    width: 100%;
+    margin-top: 40px;
+}
+
+.player-cards-info p {
+    font-size: 1.3em;
+    margin-bottom: 10px;
+}
+
+#cards-el { 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    perspective: 1000px; 
+    min-height: 150px;
+    font-size: 1.3em;
+}
+
+.footer-controls {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px 5%;
+    background-color: #1a1a1a;
+    border-top: 1px solid #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    z-index: 10;
+}
+
+#player-el, .bet-info {
+    font-size: 1.1em;
+    margin: 0;
+}
+
+#player-el span { 
+    color: #38b05e;
+    font-weight: 900;
+}
+
+.game-controls {
+    display: flex; 
+    gap: 15px;
+    margin: 0;
+}
+
+button {
+    color: #242424; 
+    background-color: #ffc107;
+    width: 150px; 
+    padding: 10px 15px; 
+    font-weight: 700;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out; 
+    text-transform: uppercase;
+    font-size: 1em;
+    letter-spacing: 1px;
+    box-shadow: 0 0 10px rgba(255, 193, 7, 0.7),
+                0 0 20px rgba(255, 193, 7, 0.5);
+}
+
+button:hover {
+    background-color: #ffd86b; 
+    color: #4d4d4d; 
+    transform: translateY(-1px);
+    box-shadow: 0 0 15px rgba(255, 193, 7, 1),
+                0 0 30px rgba(255, 193, 7, 0.8);
+}
+
+.card {
+    width: 90px;
+    height: 130px;
+    background-color: #fff; 
+    border: 1px solid #333;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.2em;
+    font-family: 'Times New Roman', serif;
+    position: relative;
+    color: #333; 
+    animation: dealCard 0.6s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+@keyframes dealCard {
+    0% {
+        opacity: 0;
+        transform: translateY(-200px) rotateX(-90deg) scale(0.7);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) rotateX(0deg) scale(1);
+    }
+}
